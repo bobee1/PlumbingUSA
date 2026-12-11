@@ -1,0 +1,199 @@
+group,service,micro,keyword,intent,volume,kd,cpc,action,target_page,build
+A,Emergency plumbing,Core,emergency plumber,Commercial,246000,51,41.54,Existing page,emergency-plumbing,Live
+A,Emergency plumbing,Core,24 hour plumber,Commercial,22200,15,40.29,Existing page,emergency-plumbing,Live
+A,Emergency plumbing,Burst pipe response,burst pipe repair,Commercial,5400,24,19.83,New service page,pipe-repair,Build 13
+A,Emergency plumbing,Overflow and flooding,toilet overflow,Informational,590,27,14.39,New guide,how-to-unclog-a-toilet,Build 11
+A,Emergency plumbing,Emergency shutoff,main water shut off valve replacement,Informational,110,24,10.00,Existing guide,how-to-turn-off-water-to-house,Live
+A,Emergency plumbing,Sewage backup,sewage backup cleanup,Informational,1600,40,0.00,Not planned,,—
+A,Emergency plumbing,Frozen pipes,frozen pipe repair,Informational,1600,9,35.97,Section in new page,pipe-repair,Build 13
+A,Emergency plumbing,After-hours,weekend plumber,Navigational,390,35,30.55,Section in existing page,emergency-plumbing,Optimize
+A,Leak detection,Core,leak detection,n/a,49500,65,27.93,Existing page,leak-detection,Live
+A,Leak detection,Core,water leak detection,Commercial,14800,61,6.92,Existing page,leak-detection,Live
+A,Leak detection,Hidden leaks,leak in wall,Informational,210,10,17.25,Section in existing page,leak-detection,Optimize
+A,Leak detection,Hidden leaks,ceiling leak repair,n/a,1300,36,22.95,Section in existing page,leak-detection,Optimize
+A,Leak detection,Underground leaks,underground water leak detection,Commercial,880,24,10.37,Section in existing page,leak-detection,Optimize
+A,Leak detection,High water bill,high water bill,Informational,260,22,21.01,Section in existing page,leak-detection,Optimize
+A,Pipe leak repair,Core,pipe leak repair,Transactional,6600,52,18.15,Section in new page,pipe-repair,Build 13
+A,Pipe leak repair,Core,leaking pipe repair,Commercial,1300,52,19.74,Section in new page,pipe-repair,Build 13
+A,Pipe leak repair,Supply lines,pinhole leak copper pipe,Informational,40,13,10.52,Section in existing page,repiping,Optimize
+A,Pipe leak repair,Fixture supply lines,water supply line replacement,n/a,20,n/a,9.41,Section in existing page,faucet-repair,Optimize
+A,Slab leak repair,Core,slab leak repair,Commercial,18100,22,21.99,Existing page,slab-leak-repair,Live
+A,Slab leak repair,Detection,slab leak detection,Commercial,8100,8,24.02,Existing page,slab-leak-repair,Live
+A,Slab leak repair,Reroute,slab leak reroute,Informational,50,4,25.91,Section in existing page,slab-leak-repair,Optimize
+A,Slab leak repair,Epoxy lining,epoxy pipe lining,Informational,720,8,10.15,Section in existing page,slab-leak-repair,Optimize
+B,Repiping,Core,repiping,Commercial,8100,8,32.80,Existing page,repiping,Live
+B,Repiping,Core,whole house repipe,Commercial,1000,6,27.42,Existing page,repiping,Live
+B,Repiping,PEX,pex repipe,Informational,720,11,25.75,Section in existing page,repiping,Optimize
+B,Repiping,Copper,copper repipe,Commercial,320,5,24.59,Section in existing page,repiping,Optimize
+B,Repiping,Polybutylene,polybutylene pipe replacement,Informational,320,22,19.67,Section in existing page,repiping,Optimize
+B,Repiping,Galvanized,galvanized pipe replacement,Informational,390,9,18.99,Section in existing page,repiping,Optimize
+B,Main water line services,Core,water line repair,Commercial,8100,34,21.22,Existing page,water-line-repair,Live
+B,Main water line services,Replacement,water line replacement,Commercial,2900,35,22.25,Existing page,water-line-repair,Live
+B,Main water line services,Main line,main water line repair,Informational,1000,10,26.05,Section in existing page,water-line-repair,Optimize
+B,Main water line services,Lead service line,lead service line replacement,Informational,480,35,7.35,Section in existing page,water-line-repair,Optimize
+B,Main water line services,Trenchless,trenchless water line replacement,n/a,4400,6,19.52,Section in existing page,water-line-repair,Optimize
+B,Pipe protection,Freeze protection,pipe insulation,n/a,18100,47,0.56,Existing guide,how-to-keep-pipes-from-freezing,Live
+B,Pipe protection,Freeze protection,heat tape for pipes,Commercial,9900,29,0.42,Existing guide,how-to-keep-pipes-from-freezing,Live
+B,Pipe protection,Noise,water hammer,Informational,8100,47,2.22,New guide,water-hammer,Build 12
+B,Pipe protection,Noise,water hammer arrestor,Informational,14800,33,0.45,New guide,water-hammer,Build 12
+B,Lead pipe services,Testing,lead pipe testing,n/a,20,n/a,3.03,Section in existing page,water-line-repair,Optimize
+B,Lead pipe services,Replacement,lead pipe replacement,Informational/Commercial,260,36,9.05,Section in existing page,water-line-repair,Optimize
+C,Drain cleaning,Core,drain cleaning,n/a,201000,33,14.01,Existing page,drain-cleaning,Live
+C,Drain cleaning,Core,clogged drain,Commercial,90500,41,25.27,Existing page,drain-cleaning,Live
+C,Drain cleaning,Kitchen sink,clogged kitchen sink,Informational,1900,13,14.43,Existing guide,how-to-unclog-a-drain,Live
+C,Drain cleaning,Bathroom sink,clogged bathroom sink,Informational,1900,27,5.98,Existing guide,how-to-unclog-a-drain,Live
+C,Drain cleaning,Shower,clogged shower drain,Informational,12100,23,8.22,Existing guide,how-to-unclog-a-drain,Live
+C,Drain cleaning,Tub,bathtub drain clog,Informational,390,19,6.22,Existing guide,how-to-unclog-a-drain,Live
+C,Drain cleaning,Floor drain,floor drain cleaning,Informational,260,16,11.65,Section in existing page,drain-cleaning,Optimize
+C,Drain cleaning,Main line,main sewer line clog,Informational,1900,33,20.43,Section in existing page,drain-cleaning,Optimize
+C,Drain cleaning,Snaking,drain snake service,Commercial,390,22,25.82,Section in existing page,drain-cleaning,Optimize
+C,Hydro jetting,Core,hydro jetting,Transactional,90500,28,16.00,Existing page,hydro-jetting,Live
+C,Hydro jetting,Grease,grease line jetting,,n/a,n/a,,Section in existing page,hydro-jetting,Optimize
+C,Hydro jetting,Descaling,cast iron pipe descaling,Informational,70,4,11.54,Section in existing page,hydro-jetting,Optimize
+C,Sewer line services,Core,sewer line repair,n/a,90500,12,21.90,Existing page,sewer-line-repair,Live
+C,Sewer line services,Replacement,sewer line replacement,Commercial,9900,18,21.15,Existing page,sewer-line-repair,Live
+C,Sewer line services,Inspection,sewer camera inspection,Commercial,14800,48,9.59,New service page,sewer-camera-inspection,Build 13
+C,Sewer line services,Inspection,sewer scope inspection,Commercial,2900,25,22.79,Section in new page,sewer-camera-inspection,Build 13
+C,Sewer line services,Trenchless,trenchless sewer repair,Commercial,18100,31,15.02,New service page,trenchless-sewer-repair,Build 12
+C,Sewer line services,Lining,cipp pipe lining,Informational,2900,26,8.89,Section in new page,trenchless-sewer-repair,Build 12
+C,Sewer line services,Pipe bursting,pipe bursting,Informational,2900,24,13.45,Section in new page,trenchless-sewer-repair,Build 12
+C,Sewer line services,Roots,tree roots in sewer line,Informational,1300,13,9.63,New guide,tree-roots-in-sewer-line,Build 14
+C,Sewer line services,Cleanout,sewer cleanout installation,Informational,320,19,13.06,Section in existing page,sewer-line-repair,Optimize
+C,Sewer line services,Backwater valve,backwater valve installation,Informational,260,10,10.13,Section in existing page,sewer-line-repair,Optimize
+C,Sewer line services,Smoke test,sewer smoke test,Informational,320,9,12.64,Section in existing page,sewer-line-repair,Optimize
+C,Septic system services,Pumping,septic tank pumping,n/a,110000,52,7.97,New service page,septic-tank-pumping,Build 11
+C,Septic system services,Inspection,septic inspection,Commercial,4400,9,10.70,Section in new page,septic-tank-repair,Build 11
+C,Septic system services,Repair,septic tank repair,n/a,60500,19,8.46,New service page,septic-tank-repair,Build 11
+C,Septic system services,Drain field,drain field repair,Commercial,1900,16,5.92,Section in new page,septic-tank-repair,Build 11
+C,Septic system services,Installation,septic system installation,Transactional,5400,45,6.13,Section in new page,septic-tank-repair,Build 11
+C,Septic system services,Conversion,septic to sewer conversion,Informational,140,22,10.15,Section in existing page,sewer-line-repair,Optimize
+C,Vents and sewer gas,Vent repair,plumbing vent repair,Transactional,320,30,8.69,New guide,plumbing-vents,Build 13
+C,Vents and sewer gas,AAV,air admittance valve,Informational,6600,32,0.39,New guide,plumbing-vents,Build 13
+C,Vents and sewer gas,Odor,sewer smell in house,Informational,1900,9,7.10,Existing guide,sewer-smell-in-house,Live
+C,Outdoor drainage,French drain,french drain installation,Informational,18100,39,7.62,New service page,french-drain-installation,Build 12
+C,Outdoor drainage,Yard drain,yard drainage solutions,Commercial,2900,33,4.51,Section in new page,french-drain-installation,Build 12
+C,Outdoor drainage,Catch basin,catch basin installation,Informational,590,37,5.87,Section in new page,french-drain-installation,Build 12
+C,Outdoor drainage,Downspout,underground downspout drain,Informational,390,27,3.37,Section in new page,french-drain-installation,Build 12
+D,Toilet services,Core,toilet repair,n/a,22200,49,15.93,Existing page,toilet-repair,Live
+D,Toilet services,Running toilet,running toilet repair,Informational,2400,51,3.44,Existing guide,how-to-fix-a-running-toilet,Live
+D,Toilet services,Leaking base,toilet leaking at base,Informational,3600,8,5.45,New guide,toilet-leaking-at-base,Build 12
+D,Toilet services,Clog,clogged toilet,Informational,12100,37,11.75,New guide,how-to-unclog-a-toilet,Build 11
+D,Toilet services,Installation,toilet installation,Commercial,22200,55,8.56,New service page,toilet-installation,Build 12
+D,Toilet services,Replacement,toilet replacement,Commercial,9900,49,3.95,Section in new page,toilet-installation,Build 12
+D,Toilet services,Bidet,bidet installation,Informational,1300,30,3.97,Section in new page,toilet-installation,Build 12
+D,Toilet services,Upflush,upflush toilet,Informational/Commercial,2400,18,1.01,Section in new page,toilet-installation,Build 12
+D,Toilet services,Flange,toilet flange repair,n/a,6600,26,8.61,New guide,toilet-leaking-at-base,Build 12
+D,Toilet services,Wax ring,toilet wax ring replacement,Informational,4400,27,3.11,New guide,toilet-leaking-at-base,Build 12
+D,Faucet services,Core,faucet repair,Informational,18100,47,14.32,Existing page,faucet-repair,Live
+D,Faucet services,Leaky faucet,leaky faucet repair,Informational,4400,30,4.02,Section in existing page,faucet-repair,Optimize
+D,Faucet services,Kitchen faucet,kitchen faucet installation,n/a,2400,33,7.53,Section in existing page,faucet-repair,Optimize
+D,Faucet services,Bathroom faucet,bathroom faucet installation,Informational,1000,31,5.58,Section in existing page,faucet-repair,Optimize
+D,Faucet services,Outdoor faucet,outdoor faucet repair,Informational,1300,43,11.23,Section in new page,outdoor-faucet-repair,Build 14
+D,Faucet services,Hose bib,frost free hose bib,Commercial,4400,15,0.50,New service page,outdoor-faucet-repair,Build 14
+D,Sink services,Installation,sink installation,Commercial,3600,37,19.12,New service page,sink-installation,Build 14
+D,Sink services,Kitchen sink,kitchen sink installation,Commercial,2900,39,8.17,Section in new page,sink-installation,Build 14
+D,Sink services,Bathroom sink,bathroom sink installation,Informational,720,36,8.69,Section in new page,sink-installation,Build 14
+D,Sink services,Utility sink,utility sink installation,Informational,210,33,9.93,Section in new page,sink-installation,Build 14
+D,Sink services,P-trap,p trap replacement,Informational,480,25,4.55,Section in new page,sink-installation,Build 14
+D,Shower and tub services,Shower valve,shower valve replacement,Informational,6600,33,3.83,Section in new page,shower-repair,Build 13
+D,Shower and tub services,Shower repair,shower repair,n/a,5400,16,17.79,New service page,shower-repair,Build 13
+D,Shower and tub services,Showerhead,shower head installation,Informational,880,35,3.23,Section in new page,shower-repair,Build 13
+D,Shower and tub services,Tub install,bathtub installation,n/a,9900,38,17.86,New service page,bathtub-installation,Build 13
+D,Shower and tub services,Walk-in tub,walk in tub installation,Transactional,1300,20,12.08,Section in new page,bathtub-installation,Build 13
+D,Shower and tub services,Conversion,tub to shower conversion,Informational,12100,32,14.20,Section in new page,bathtub-installation,Build 13
+D,Shower and tub services,Shower pan,shower pan replacement,Informational,880,14,6.07,Section in new page,shower-repair,Build 13
+D,Garbage disposal services,Core,garbage disposal repair,n/a,27100,19,17.74,Existing page,garbage-disposal-repair,Live
+D,Garbage disposal services,Installation,garbage disposal installation,Informational,14800,41,10.54,New service page,garbage-disposal-installation,Build 12
+D,Garbage disposal services,Replacement,garbage disposal replacement,Informational/Commercial,14800,50,8.90,Section in new page,garbage-disposal-installation,Build 12
+D,Appliance hookups,Dishwasher,dishwasher installation,Commercial,5400,46,7.63,New service page,appliance-hookups,Build 14
+D,Appliance hookups,Ice maker,ice maker line installation,n/a,20,n/a,8.95,Section in new page,appliance-hookups,Build 14
+D,Appliance hookups,Washer,washing machine hookup,Informational,590,29,5.90,Section in new page,appliance-hookups,Build 14
+D,Appliance hookups,Gas range,gas stove installation,Commercial,1900,25,7.34,Section in new page,gas-line-installation,Build 13
+D,Appliance hookups,Gas dryer,gas dryer hookup,Informational,3600,27,7.69,Section in new page,gas-line-installation,Build 13
+E,Water heater repair,Core,water heater repair,n/a,201000,36,32.02,Existing page,water-heater-repair,Live
+E,Water heater repair,No hot water,no hot water,Informational,3600,18,8.81,New guide,no-hot-water,Build 13
+E,Water heater repair,Leaking,water heater leaking,Informational,12100,32,21.50,Existing guide,water-heater-leaking,Live
+E,Water heater repair,Gas,gas water heater repair,Commercial,8100,37,19.47,New service page,gas-water-heater-repair,Build 15
+E,Water heater repair,Electric,electric water heater repair,Commercial,5400,31,16.16,New service page,electric-water-heater-repair,Build 15
+E,Water heater repair,Pilot,water heater pilot light,Informational,2400,20,11.40,New guide,no-hot-water,Build 13
+E,Water heater repair,Anode,anode rod replacement,Informational,1600,39,2.57,Section in existing page,water-heater-repair,Optimize
+E,Water heater installation,Core,water heater installation,Commercial,165000,64,18.60,Existing page,water-heater-installation,Live
+E,Water heater installation,Replacement,water heater replacement,n/a,246000,56,16.90,Existing page,water-heater-installation,Live
+E,Water heater installation,Expansion tank,expansion tank installation,Informational,720,25,11.08,Section in existing page,water-heater-installation,Optimize
+E,Water heater installation,Flush,water heater flush,Commercial,4400,38,8.11,New guide,how-to-flush-a-water-heater,Build 14
+E,Tankless water heaters,Core,tankless water heater installation,Commercial,74000,43,11.52,Existing page,tankless-water-heaters,Live
+E,Tankless water heaters,Repair,tankless water heater repair,Commercial,18100,17,32.13,New service page,tankless-water-heater-repair,Build 11
+E,Tankless water heaters,Descaling,tankless water heater flush,Informational,2400,25,8.42,Section in new page,tankless-water-heater-repair,Build 11
+E,Other water heating,Heat pump,heat pump water heater installation,n/a,2900,27,8.28,New service page,heat-pump-water-heaters,Build 15
+E,Other water heating,Solar,solar water heater,Informational,9900,41,1.52,Section in existing page,water-heater-installation,Optimize
+E,Other water heating,Recirculation,hot water recirculation pump,Informational,2400,18,0.62,New service page,hot-water-recirculation,Build 15
+E,Boilers and hydronic,Boiler repair,boiler repair,Commercial,22200,6,22.46,New service page,boiler-repair,Build 11
+E,Boilers and hydronic,Boiler install,boiler installation,n/a,9900,16,11.19,Section in new page,boiler-repair,Build 11
+E,Boilers and hydronic,Radiant,radiant floor heating installation,Informational,880,15,3.18,Section in new page,boiler-repair,Build 11
+F,Gas line services,Core,gas line repair,Commercial,12100,11,25.57,Existing page,gas-line-repair,Live
+F,Gas line services,Installation,gas line installation,Commercial,9900,28,16.67,New service page,gas-line-installation,Build 13
+F,Gas line services,Leak,gas leak repair,Commercial,4400,15,20.03,Section in existing page,gas-line-repair,Optimize
+F,Gas line services,Leak detection,gas leak detection,Commercial,4400,35,1.13,Section in existing page,gas-line-repair,Optimize
+F,Gas line services,Outdoor,gas line for grill,n/a,320,30,1.00,Section in new page,gas-line-installation,Build 13
+F,Gas line services,Generator,generator gas line,Informational/Commercial,140,24,2.19,Section in new page,gas-line-installation,Build 13
+F,Gas line services,Pressure test,gas line pressure test,Informational,880,14,6.71,Section in new page,gas-line-installation,Build 13
+F,Gas line services,Earthquake valve,earthquake gas shut off valve,Informational,320,17,2.07,Section in new page,gas-line-installation,Build 13
+G,Water treatment,Softener,water softener installation,n/a,110000,39,11.27,Existing page,water-softener-installation,Live
+G,Water treatment,Softener repair,water softener repair,Commercial,33100,16,18.96,New service page,water-softener-repair,Build 11
+G,Water treatment,Whole house filter,whole house water filter installation,Informational,1600,35,7.41,New service page,water-filtration,Build 14
+G,Water treatment,Reverse osmosis,reverse osmosis installation,Informational,1000,26,8.78,Section in new page,water-filtration,Build 14
+G,Water treatment,UV,uv water purifier,n/a,1600,31,1.08,Section in new page,water-filtration,Build 14
+G,Water treatment,Testing,water testing,Commercial,49500,46,3.64,Not planned,,—
+G,Water treatment,Iron,iron filter for well water,Informational/Commercial,2900,14,2.46,Section in new page,water-filtration,Build 14
+G,Water pressure services,Low pressure,low water pressure,Informational,2900,27,4.62,Existing guide,low-water-pressure-in-house,Live
+G,Water pressure services,PRV,pressure reducing valve replacement,Informational,170,31,10.54,Section in new page,water-pressure-services,Build 15
+G,Water pressure services,Booster,water pressure booster pump,Informational/Commercial,2900,24,0.80,New service page,water-pressure-services,Build 15
+G,Backflow services,Testing,backflow testing,n/a,9900,28,0.00,Existing page,backflow-testing,Live
+G,Backflow services,Installation,backflow preventer installation,Informational,1300,13,10.92,Section in existing page,backflow-testing,Optimize
+G,Backflow services,Repair,backflow preventer repair,Informational,2400,31,13.46,Section in existing page,backflow-testing,Optimize
+G,Backflow services,RPZ,rpz valve,Informational,2400,21,1.55,Section in existing page,backflow-testing,Optimize
+G,Sump and ejector pumps,Sump install,sump pump installation,n/a,33100,52,11.01,Existing page,sump-pump-installation,Live
+G,Sump and ejector pumps,Sump repair,sump pump repair,Commercial,22200,10,22.60,New service page,sump-pump-repair,Build 11
+G,Sump and ejector pumps,Sump replacement,sump pump replacement,Commercial,12100,26,12.70,Section in new page,sump-pump-repair,Build 11
+G,Sump and ejector pumps,Battery backup,battery backup sump pump,Commercial,3600,8,1.14,Section in existing page,sump-pump-installation,Optimize
+G,Sump and ejector pumps,Ejector,sewage ejector pump,Informational,5400,14,2.86,New service page,sewage-ejector-pump,Build 14
+G,Sump and ejector pumps,Grinder,grinder pump repair,Commercial,590,4,16.54,Section in new page,sewage-ejector-pump,Build 14
+G,Well water plumbing,Well pump repair,well pump repair,Commercial,14800,15,10.00,New service page,well-pump-repair,Build 12
+G,Well water plumbing,Well pump replacement,well pump replacement,Commercial,6600,26,5.18,Section in new page,well-pump-repair,Build 12
+G,Well water plumbing,Pressure tank,well pressure tank replacement,Informational/Commercial,2900,31,5.11,Section in new page,well-pump-repair,Build 12
+G,Well water plumbing,Pressure switch,well pump pressure switch,Informational,18100,23,0.41,Section in new page,well-pump-repair,Build 12
+H,Outdoor plumbing,Irrigation repair,sprinkler repair,Commercial,14800,13,5.43,New service page,sprinkler-repair,Build 12
+H,Outdoor plumbing,Irrigation install,sprinkler system installation,n/a,18100,47,5.53,Section in new page,sprinkler-repair,Build 12
+H,Outdoor plumbing,Winterizing,sprinkler blowout,Commercial,2900,29,4.11,Section in new page,sprinkler-repair,Build 12
+H,Outdoor plumbing,Pool,pool plumbing repair,Commercial,1000,2,8.36,New service page,pool-plumbing,Build 15
+H,Outdoor plumbing,Outdoor kitchen,outdoor kitchen plumbing,Informational,70,1,6.86,Section in new page,remodel-plumbing,Build 15
+H,Remodel plumbing,Bathroom,bathroom remodel plumbing,Transactional,260,19,16.16,Section in new page,remodel-plumbing,Build 15
+H,Remodel plumbing,Rough-in,plumbing rough in,Informational,1300,17,12.91,Section in new page,remodel-plumbing,Build 15
+H,Remodel plumbing,Kitchen,kitchen remodel plumbing,Commercial,90,3,0.00,Section in new page,remodel-plumbing,Build 15
+H,Remodel plumbing,Basement bath,basement bathroom plumbing,Informational,1600,25,6.98,Section in new page,remodel-plumbing,Build 15
+H,New construction plumbing,Core,new construction plumbing,Commercial,1900,6,9.67,New service page,remodel-plumbing,Build 15
+H,Basement and laundry,Floor drain,basement floor drain,Informational,1300,10,10.89,Section in existing page,drain-cleaning,Optimize
+H,Basement and laundry,Laundry,laundry room plumbing,Informational,170,11,12.55,Section in new page,remodel-plumbing,Build 15
+H,Mobile home plumbing,Core,mobile home plumbing,Informational,720,12,10.82,New service page,mobile-home-plumbing,Build 15
+I,Commercial plumbing,Core,commercial plumber,Commercial,5400,20,21.35,Existing page,commercial-plumbing,Live
+I,Commercial plumbing,Restaurant,restaurant plumbing,Commercial,320,4,25.89,Section in existing page,commercial-plumbing,Optimize
+I,Commercial plumbing,Restrooms,flushometer repair,Informational/Transactional,40,30,9.08,Section in existing page,commercial-plumbing,Optimize
+I,Commercial plumbing,Maintenance,commercial plumbing maintenance,Informational,1000,12,0.00,Section in existing page,commercial-plumbing,Optimize
+I,Grease trap services,Cleaning,grease trap cleaning,n/a,8100,26,13.52,New service page,grease-trap-services,Build 13
+I,Grease trap services,Pumping,grease trap pumping,Commercial,2900,15,13.61,Section in new page,grease-trap-services,Build 13
+I,Grease trap services,Installation,grease trap installation,Informational,1600,10,10.59,Section in new page,grease-trap-services,Build 13
+I,Commercial food-service,Ice machine,ice machine plumbing,n/a,20,n/a,0.00,Not planned,,—
+I,Safety fixtures,Eyewash,eyewash station installation,Informational,170,11,0.00,Not planned,,—
+I,Safety fixtures,Medical gas,medical gas installation,Navigational,260,19,4.38,Not planned,,—
+J,Plumbing inspections,Core,plumbing inspection,n/a,2900,18,18.39,New service page,plumbing-inspection,Build 14
+J,Plumbing inspections,Pre-purchase,home plumbing inspection,Commercial,260,7,17.29,Section in new page,plumbing-inspection,Build 14
+J,Plumbing inspections,4-point,4 point inspection,Commercial,2400,34,4.48,Section in new page,plumbing-inspection,Build 14
+J,Maintenance plans,Core,plumbing maintenance plan,Informational,210,8,9.54,Not planned,,—
+J,Maintenance plans,Winterize,winterize house plumbing,Informational,170,14,0.00,Existing guide,how-to-keep-pipes-from-freezing,Live
+J,Smart plumbing,Shutoff valve,automatic water shut off valve,Informational/Commercial,2400,13,1.23,New service page,smart-leak-protection,Build 15
+J,Smart plumbing,Leak sensor,water leak detector,Commercial,9900,42,40.85,Section in new page,smart-leak-protection,Build 15
+J,Smart plumbing,Touchless,touchless faucet installation,Informational,50,25,0.00,Section in existing page,faucet-repair,Optimize
+J,Trenchless and excavation,Line locating,water line locator,Informational/Commercial,390,9,5.72,Section in existing page,water-line-repair,Optimize
+J,Trenchless and excavation,Hydro-excavation,hydro excavation,Transactional,3600,22,3.14,Not planned,,—
+J,Permits and code,Core,plumbing permit,Informational,260,46,7.59,Not planned,,—
+J,Disaster recovery,Flood,plumbing after flood,,n/a,n/a,,Not planned,,—

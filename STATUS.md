@@ -78,6 +78,11 @@ Last updated: 2026-11-24 (Build 10 — staged with 6c–9, waiting on Census dat
 - **Owner action (one run covers 6c–10):** `git pull`, `python3 scripts/census_pull.py`, commit research/13–23 JSON files.
 - **Backlog note:** 125 city pages are now staged and unpublished. Their local facts (utilities, permit offices) were written from general knowledge; spot-checking them is recommended before or soon after launch.
 
+## Also done — Service expansion plan (2026-12-11)
+- Full plumbing taxonomy: 46 services, 165 micro-services, 595 nano-services.
+- Semrush Keyword Overview (Bulk Analysis, browser, US) for 198 service keywords → `research/24-service-keywords-semrush-ui.csv`.
+- Plan workbook: `docs/PipeMend-Service-Expansion-Plan.xlsx` — 31 new service pages + 9 new guides in Builds 11–15, and 15 existing pages to strengthen with new sections.
+
 ## Coming
 | Build | Scope | Needs from owner |
 | --- | --- | --- |
