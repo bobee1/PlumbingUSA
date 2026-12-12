@@ -103,15 +103,15 @@ Last updated: 2026-11-24 (Build 10 — staged with 6c–9, waiting on Census dat
 | 11 (next) | Fact-check pass on staged city copy (utilities, permit offices) with web search, or Wave 3 remainder (Chattanooga, Tallahassee, Bridgeport, Eugene, Salem, Augusta, …) — owner's choice | — |
 | 7, 7b | Wave 2 cities, 25 per build | — |
 | 8+ | Wave 3 towns (50+ searches/mo) 25 per build; next guides; Search Console refreshes | Search Console access once live |
-| Launch | Buy pipemend.us, Cloudflare Pages project, real toll-free number, email, Resend keys | Domain, number, email, Resend key |
+| Launch | Site is live at https://pipemend.us. Still to do: real toll-free number, email, Resend keys | Number, email, Resend key |
 
 ## Open items
 - **Phone number:** 1-800-555-0199 is in the 555-01xx range reserved for fiction and cannot receive calls. Swap after deployment: change `phone_display` / `phone_e164` in `src/site.json`, rebuild and push.
-- **Domain:** buy pipemend.us soon (pipemend.com also had no DNS records on 2026-11-19).
+- **Domain:** live at https://pipemend.us (confirmed by owner 2026-12-12).
 - **Email:** add to `src/site.json` once the domain is bought.
 - **Resend env vars** for the contact form: `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`.
 - **Licensing-ad risk (owner aware):** Georgia, Texas, Illinois, Maryland, California and Minnesota limit plumbing ads to licensed plumbers. Pages say work is done by licensed local plumbers; each state page now names its licensing authority.
-- **Semrush API:** the connector reports "account_disabled" (2026-12-12). Contact Semrush support (https://www.semrush.com/company/contacts/) to restore API access; the logged-in browser UI is used meanwhile.
+- **Semrush:** use the Semrush website in the built-in browser only. Do not use the Semrush MCP connector unless the owner asks for it; connecting it has led to account suspensions.
 - **Process claims to confirm:** written estimates before work, permits pulled when required, photo records after each job.
 
 ## Deployment
