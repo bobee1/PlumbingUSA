@@ -118,3 +118,9 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 112 | 2026-11-24 | 10 | Stand-in test of 125 staged pages: all checks | Done | PASS; stand-ins deleted |
 | 113 | — | 10 | Owner runs Census script; publish 125 pages | Waiting | Owner action |
 | 114 | — | 11 | Fact-check pass on staged city copy, or Wave 3 remainder | Planned | Owner's choice |
+| 115 | 2026-12-12 | Review | Technical, schema, link, sitemap, image and heading audit of all 145 built pages | Done | Clean apart from items 116–118 |
+| 116 | 2026-12-12 | Review | Schema: Plumber/LocalBusiness node replaced by Organization + service catalog | Done | Live now |
+| 117 | 2026-12-12 | Review | Titles: repiping, commercial plumbing, privacy, terms; repiping H1 | Done | Live now |
+| 118 | 2026-12-12 | Review | 480w hero and 600w guide-card image variants with srcset | Done | Live now |
+| 119 | 2026-12-12 | Review | Competitor word-count and topic benchmark, 19 pages (research/26) and topic gaps filled on 9 service pages | Done | No padding needed |
+| 120 | 2026-12-12 | Review | Lighthouse (4 pages × 2 devices) and 144-page responsive sweep | Done | All 100; no overflow |

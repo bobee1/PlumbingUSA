@@ -83,6 +83,15 @@ Last updated: 2026-11-24 (Build 10 — staged with 6c–9, waiting on Census dat
 - Semrush Keyword Overview (Bulk Analysis, browser, US) for 198 service keywords → `research/24-service-keywords-semrush-ui.csv`.
 - Plan workbook: `docs/PipeMend-Service-Expansion-Plan.xlsx` — 31 new service pages + 9 new guides in Builds 11–15, and 15 existing pages to strengthen with new sections.
 
+## Also done — Review pass on built pages (2026-12-12)
+- **Technical:** 145 pages, sitemap 144 URLs, no broken links or orphans, canonicals/OG/JSON-LD valid, alt text and image sizes set.
+- **Schema:** removed the `Plumber` (LocalBusiness) node, which had no street address or price range. The Organization now carries the service catalog and each Service points to it as provider.
+- **Titles:** repiping now leads with "Repiping Services" (H1 "Whole-House Repiping Services"), leaving "pipe repair" free for its own page. Commercial page title now says "Commercial Plumber". Privacy and Terms titles lengthened.
+- **Images:** added 480w hero variants and 600w guide-card variants with srcset.
+- **Content vs competitors:** 19 competitor pages benchmarked (`research/26-competitor-benchmarks.csv`). Their main body runs ~430–1,200 words; ours run 1,130–1,450, so no page was padded. Small topic gaps filled: tunneling (slab leak), phantom flush and tank sweating (toilet), PSI and maintenance jetting (hydro jetting), warranty (water heater repair), propane (installation), frozen sewer lines, drain maintenance cleaning, sump basin.
+- **Checks:** audit.py PASS, readability PASS, Lighthouse 100/100/100/100 on home, toilet repair, blog hub and Phoenix (mobile LCP 1.2–1.8 s, CLS 0), 144 pages × 360/768/1280 px with no overflow or console errors.
+- **Semrush:** the API connector now reports the account as disabled; the browser UI still works. SEO Writing Assistant needs the Guru plan.
+
 ## Coming
 | Build | Scope | Needs from owner |
 | --- | --- | --- |
@@ -102,7 +111,7 @@ Last updated: 2026-11-24 (Build 10 — staged with 6c–9, waiting on Census dat
 - **Email:** add to `src/site.json` once the domain is bought.
 - **Resend env vars** for the contact form: `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`.
 - **Licensing-ad risk (owner aware):** Georgia, Texas, Illinois, Maryland, California and Minnesota limit plumbing ads to licensed plumbers. Pages say work is done by licensed local plumbers; each state page now names its licensing authority.
-- **Semrush key:** the Semrush connector returned "wrong format or empty key" on 2026-11-20. Still failing in Build 6. Reconnect or check the API key so later city waves can use fresh SERP data.
+- **Semrush API:** the connector reports "account_disabled" (2026-12-12). Contact Semrush support (https://www.semrush.com/company/contacts/) to restore API access; the logged-in browser UI is used meanwhile.
 - **Process claims to confirm:** written estimates before work, permits pulled when required, photo records after each job.
 
 ## Deployment

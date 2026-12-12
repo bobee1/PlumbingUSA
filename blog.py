@@ -49,7 +49,9 @@ def post_header(meta, brand):
 
 def post_card(p, heading="h3"):
     img = p["image"]
-    return (f'<article class="post-card"><a href="{p["path"]}"><img src="{img["webp"]}" width="1200" height="630" '
+    small = img["webp"][:-5] + "-600.webp"
+    return (f'<article class="post-card"><a href="{p["path"]}"><img src="{small}" srcset="{small} 600w, {img["webp"]} 1200w" '
+            f'sizes="(max-width: 700px) 100vw, 380px" width="1200" height="630" '
             f'alt="{esc(img["alt"])}" loading="lazy" decoding="async"></a>'
             f'<p class="post-cat">{esc(p["category"])}</p><{heading}><a href="{p["path"]}">{esc(p["h1"])}</a></{heading}>'
             f'<p>{esc(p["card"])}</p></article>')

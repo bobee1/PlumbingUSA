@@ -252,7 +252,7 @@ def schema_graph(meta, crumb_schema):
         sv = meta["service"]
         graph.append({"@type": "Service", "@id": BASE + meta["path"] + "#service", "name": sv["name"],
                       "serviceType": sv.get("serviceType", sv["name"]), "description": meta["description"],
-                      "provider": {"@id": BASE + "/#business"}, "url": BASE + meta["path"],
+                      "provider": {"@id": org_id}, "url": BASE + meta["path"],
                       "areaServed": sv.get("areaServed", {"@type": "Country", "name": "United States"}),
                       "availableChannel": {"@type": "ServiceChannel", "servicePhone": {"@type": "ContactPoint",
                           "telephone": SITE["phone_e164"], "contactType": "customer service", "areaServed": "US"}}})
@@ -262,15 +262,14 @@ def schema_graph(meta, crumb_schema):
             {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": strip_tags(f["a"])}}
             for f in meta["faq"]]})
     if meta.get("home") or meta.get("service"):
-        graph.append({"@type": "Plumber", "@id": BASE + "/#business", "name": SITE["brand"],
-                      "url": BASE + "/", "telephone": SITE["phone_e164"], "image": BASE + "/img/logo-512.png",
-                      "description": "Plumbing company taking calls 24/7 from homes and businesses across the United States for leaks, clogs, water heaters, sewer lines and emergency repairs.",
-                      "parentOrganization": {"@id": org_id},
-                      "areaServed": {"@type": "Country", "name": "United States", "sameAs": "https://en.wikipedia.org/wiki/United_States"},
-                      "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Plumbing services", "itemListElement": [
+        # No street address or price range to publish (nationwide, phone-only), so the
+        # business is described as an Organization with a service catalog, not a LocalBusiness/Plumber.
+        graph[0]["description"] = "Plumbing service taking calls 24/7 from homes and businesses across the United States for leaks, clogs, water heaters, sewer lines and emergency repairs."
+        graph[0]["knowsAbout"] = [{"@type": "Thing", "name": "Plumbing", "sameAs": "https://en.wikipedia.org/wiki/Plumbing"}]
+        graph[0]["hasOfferCatalog"] = {"@type": "OfferCatalog", "name": "Plumbing services", "itemListElement": [
                           {"@type": "Offer", "itemOffered": dict({"@type": "Service", "name": x["name"]},
                               **({"url": f"{BASE}/services/{x['slug']}/"} if f"/services/{x['slug']}/" in LIVE else {}))}
-                          for x in SERVICES]}})
+                          for x in SERVICES]}
     if meta.get("hero"):
         page["primaryImageOfPage"] = {"@type": "ImageObject", "url": BASE + meta["hero"]["src"]}
     if crumb_schema:
@@ -290,7 +289,8 @@ def hero_html(meta):
     img = ""
     if meta.get("hero"):
         h = meta["hero"]
-        srcset = f'{h["src_small"]} 800w, {h["src"]} {h["w"]}w' if h.get("src_small") else ""
+        srcset = (f'{h["src_small"][:-5]}-480.webp 480w, {h["src_small"]} 800w, {h["src"]} {h["w"]}w'
+                  if h.get("src_small") else "")
         img = (f'<figure class="hero-img"><img src="{h["src"]}" '
                + (f'srcset="{srcset}" sizes="(max-width: 900px) 100vw, 45vw" ' if srcset else "")
                + f'width="{h["w"]}" height="{h["h"]}" alt="{esc(h["alt"])}" fetchpriority="high" decoding="async"></figure>')
