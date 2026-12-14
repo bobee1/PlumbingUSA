@@ -92,6 +92,11 @@ Last updated: 2026-11-24 (Build 10 — staged with 6c–9, waiting on Census dat
 - **Checks:** audit.py PASS, readability PASS, Lighthouse 100/100/100/100 on home, toilet repair, blog hub and Phoenix (mobile LCP 1.2–1.8 s, CLS 0), 144 pages × 360/768/1280 px with no overflow or console errors.
 - **Semrush:** the API connector now reports the account as disabled; the browser UI still works. SEO Writing Assistant needs the Guru plan.
 
+## Also done — Search and analytics (2026-12-14)
+- Owner submitted pipemend.us and its sitemap to Google Search Console and Bing Webmaster Tools.
+- Google Analytics 4 (`G-2QYK3W0TW4`, set as `ga_id` in `src/site.json`) loads on every page via `/js/ga.js`. Phone taps send `click_to_call`; contact-form sends send `generate_lead`. Mark both as key events in GA4.
+- Privacy policy now names Google Analytics and its cookies, with opt-out links.
+
 ## Coming
 | Build | Scope | Needs from owner |
 | --- | --- | --- |

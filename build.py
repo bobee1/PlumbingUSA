@@ -376,6 +376,8 @@ def page_html(meta, pages_by_path, css):
 <link rel="manifest" href="/site.webmanifest">
 <style>{css}</style>
 <script type="application/ld+json">{tokens(schema_graph(meta, crumb_schema))}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id={SITE["ga_id"]}"></script>
+<script src="/js/ga.js"></script>
 <script src="/js/site.js" defer></script>
 </head>
 <body class="{meta.get('body_class', '')}">
