@@ -113,7 +113,8 @@ Last updated: 2026-11-24 (Build 10 — staged with 6c–9, waiting on Census dat
 - 3/7 done: Boiler Repair & Installation (`/services/boiler-repair/`), 1,700 words, covering repair, installation and radiant floor heat.
 - 4/7 done: Sump Pump Repair (`/services/sump-pump-repair/`), 1,697 words. Owner chose to split: the existing sump page now targets installation and battery backup only, and the two link both ways.
 - 5/7 done: Water Softener Repair (`/services/water-softener-repair/`), 1,529 words; existing softener page now targets installation and replacement.
-- Next: 6/7 Tankless Water Heater Repair (same split planned).
+- 6/7 done: Tankless Water Heater Repair & Flushing (`/services/tankless-water-heater-repair/`), 1,698 words; existing tankless page now targets installation and sizing.
+- Next: 7/7 Guide: How to Unclog a Toilet.
 
 ## Coming
 | Build | Scope | Needs from owner |
