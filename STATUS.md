@@ -110,7 +110,8 @@ Last updated: 2026-11-24 (Build 10 — staged with 6c–9, waiting on Census dat
 - 1/7 done: Septic Tank Repair (`/services/septic-tank-repair/`), 1,698 words. Covers repair, drain field repair, inspections and new systems. Competitor pages run about 300–1,000 words; this page covers four keyword intents.
 - 2/7 done: Septic Tank Pumping (`/services/septic-tank-pumping/`), 1,668 words, with the Ohio State Extension pumping-frequency table and the EPA pump-out rule.
 - audit.py home cap raised to 2,000 words (services grid grows with each new service).
-- Next: 3/7 Boiler Repair & Installation.
+- 3/7 done: Boiler Repair & Installation (`/services/boiler-repair/`), 1,700 words, covering repair, installation and radiant floor heat.
+- Next: 4/7 Sump Pump Repair (owner decision needed: the existing sump page already targets repair).
 
 ## Coming
 | Build | Scope | Needs from owner |
