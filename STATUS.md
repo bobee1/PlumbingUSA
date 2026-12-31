@@ -106,6 +106,10 @@ Last updated: 2026-11-24 (Build 10 — staged with 6c–9, waiting on Census dat
 - The at-a-glance table shows the count and links to the list. Data in `research/27-city-zip-codes.json`.
 - Note: a few hand-picked sample ZIPs in meta.json (e.g. Las Vegas 89148, Savannah 31410) are mailing-address ZIPs outside city limits; they stay in the county wording but are not in the city list.
 
+## Build 11 in progress (one page at a time)
+- 1/7 done: Septic Tank Repair (`/services/septic-tank-repair/`), 1,698 words. Covers repair, drain field repair, inspections and new systems. Competitor pages run about 300–1,000 words; this page covers four keyword intents.
+- Next: 2/7 Septic Tank Pumping.
+
 ## Coming
 | Build | Scope | Needs from owner |
 | --- | --- | --- |
