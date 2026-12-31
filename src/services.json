@@ -7,6 +7,7 @@
  {"slug": "tankless-water-heaters", "name": "Tankless water heaters", "card": "Gas and electric tankless units installed, descaled and repaired."},
  {"slug": "sewer-line-repair", "name": "Sewer line repair", "card": "Camera inspection, root removal, spot repairs and trenchless sewer line replacement."},
  {"slug": "septic-tank-repair", "name": "Septic tank repair", "card": "Backups, broken baffles, cracked tanks and failing drain fields, plus inspections and new systems."},
+ {"slug": "septic-tank-pumping", "name": "Septic tank pumping", "card": "Full pump-outs of every compartment, with a baffle and filter check and a schedule for the next one."},
  {"slug": "leak-detection", "name": "Leak detection", "card": "Hidden leaks in walls, ceilings and yards found with acoustic, thermal and pressure tests."},
  {"slug": "slab-leak-repair", "name": "Slab leak repair", "card": "Leaks in pipes under a concrete slab located and fixed by spot repair or reroute."},
  {"slug": "repiping", "name": "Pipe repair and repiping", "card": "Burst, corroded or leaking pipes repaired, or whole-home repiping in PEX or copper."},
