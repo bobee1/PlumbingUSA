@@ -111,7 +111,8 @@ Last updated: 2026-11-24 (Build 10 — staged with 6c–9, waiting on Census dat
 - 2/7 done: Septic Tank Pumping (`/services/septic-tank-pumping/`), 1,668 words, with the Ohio State Extension pumping-frequency table and the EPA pump-out rule.
 - audit.py home cap raised to 2,000 words (services grid grows with each new service).
 - 3/7 done: Boiler Repair & Installation (`/services/boiler-repair/`), 1,700 words, covering repair, installation and radiant floor heat.
-- Next: 4/7 Sump Pump Repair (owner decision needed: the existing sump page already targets repair).
+- 4/7 done: Sump Pump Repair (`/services/sump-pump-repair/`), 1,697 words. Owner chose to split: the existing sump page now targets installation and battery backup only, and the two link both ways.
+- Next: 5/7 Water Softener Repair.
 
 ## Coming
 | Build | Scope | Needs from owner |
