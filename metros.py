@@ -3,6 +3,7 @@
 Inputs:
   research/10-city-acs.json            Census ACS 2020-2024 housing data for each city
   research/11-city-heating-fuel.json   Census ACS B25040 heating fuel for each city
+  research/27-city-zip-codes.json      Census 2020 ZCTA-to-place relationship: full ZIP code list per city
   src/metros/meta.json                 city, state, county, ZIP codes, neighborhoods, nearby cities, Semrush figures
   src/metros/content/<slug>.json       hand-written copy: lead, risk, why, water, problems, tips, areas, permits, FAQ
 A page is built only when its content file and Census data both exist, so cities go live batch by batch.
@@ -25,6 +26,8 @@ for _a, _f in [("13-city-acs-6c.json", "14-city-heating-fuel-6c.json"),
         ACS.update(json.loads((ROOT / "research" / _a).read_text())["places"])
         FUEL.update(json.loads((ROOT / "research" / _f).read_text())["places"])
 MMETA = json.loads((ROOT / "src" / "metros" / "meta.json").read_text())
+# Census 2020 ZCTA-to-place relationship: every ZIP code that lies mostly in, or covers a real part of, each city
+ZIPS = json.loads((ROOT / "research" / "27-city-zip-codes.json").read_text())["places"]
 CDIR = ROOT / "src" / "metros" / "content"
 
 
@@ -78,6 +81,20 @@ def fuel(slug):
     return dict(zip(S.FUEL_LABELS, FUEL[MMETA[slug]["fuel"]][:7]))
 
 
+def zip_section(slug, city):
+    zs = ZIPS[slug]
+    n = len(zs)
+    intro = S.pick(slug, [f"PipeMend takes plumbing calls from all {n} ZIP codes in {city}. Tell the dispatcher your ZIP code when you call so the nearest plumber is sent.",
+                          f"These are the {n} ZIP codes in {city} that PipeMend serves. Give your ZIP code when you call, and the closest available plumber is dispatched.",
+                          f"PipeMend covers every one of the {n} ZIP codes below in {city}. Mention your ZIP code on the call to get the nearest plumber."], "zip")
+    items = "".join(f"<li>{z}</li>" for z in zs)
+    return (f'<h2 id="zip-codes">ZIP codes served in {city}</h2>\n<p>{intro}</p>\n'
+            f'<ul class="zip-list" aria-label="ZIP codes served in {city}">{items}</ul>\n'
+            f'<p class="small-note">ZIP list built from the U.S. Census Bureau 2020 '
+            f'<a href="https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html" rel="noopener">ZIP Code Tabulation Areas</a> '
+            f'that lie mostly inside {city} or cover a real part of it. Some of these ZIP codes also reach neighboring towns, and PipeMend serves those areas too.</p>')
+
+
 def glance(slug, c):
     m, a, f = MMETA[slug], acs(slug), fuel(slug)
     rows = [("Population", S.fmt(a["pop"])), ("Housing units", S.fmt(a["units"])),
@@ -87,7 +104,7 @@ def glance(slug, c):
             ("Homes heated with natural gas", f"{f['Utility gas']:g}%"),
             ("Homes heated with electricity", f"{f['Electricity']:g}%"),
             ("Water utility", c["utility"]), ("County", m["county"]),
-            ("Sample ZIP codes", ", ".join(m["zips"]))]
+            ("ZIP codes served", f'{len(ZIPS[slug])} (<a href="#zip-codes">full list</a>)')]
     trs = "".join(f'<tr><th scope="row">{k}</th><td>{v}</td></tr>' for k, v in rows)
     return f'<div class="table-scroll"><table class="facts"><tbody>{trs}</tbody></table></div>'
 
@@ -219,6 +236,8 @@ def page(slug):
 
 <h2>Neighborhoods and areas served in {city}</h2>
 <p>{c['areas']}</p>{nb}
+
+{zip_section(slug, city)}
 
 <h2>Plumbing permits and licenses in {city}</h2>
 <p>{permits}</p>

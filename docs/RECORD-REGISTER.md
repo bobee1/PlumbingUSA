@@ -127,3 +127,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 121 | 2026-12-14 | Analytics | Google Analytics 4 (G-2QYK3W0TW4) on all pages; click_to_call and generate_lead events; CSP allows Google tag hosts; privacy policy updated | Done | Live after deploy |
 | 122 | 2026-12-31 | Step 1 | ACS 2020-2024 5-year housing and heating-fuel data for 125 staged cities, from www2.census.gov table-based summary files via browser (research/13-16, 18-23); 50 live cities re-checked, all match | Done | research files |
 | 123 | 2026-12-31 | Step 1 | Published the 125 staged city pages (Builds 6c, 7, 8, 9, 10): 270 pages, sitemap 269 URLs; audit, readability and site audit pass | Done | Live now |
+| 124 | 2026-12-31 | Step 2 | Full ZIP code lists for all 175 cities from the Census 2020 ZCTA-to-place relationship file (research/27-city-zip-codes.json, 2,930 ZIPs; rule in file) | Done | research file |
+| 125 | 2026-12-31 | Step 2 | City pages: "ZIP codes served" section with every ZIP, link from the at-a-glance table, Census source note; 269 pages × 3 widths, no overflow | Done | Live now |

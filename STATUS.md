@@ -101,6 +101,11 @@ Last updated: 2026-11-24 (Build 10 — staged with 6c–9, waiting on Census dat
 - Census housing and heating-fuel data for the 125 cities in Builds 6c–10 pulled from the ACS 2020–2024 5-year table-based summary files on www2.census.gov (the API now needs a key). The 50 live cities were re-pulled the same way and match the existing data.
 - Site now has 270 pages (175 city pages); sitemap 269 URLs. audit.py, readability.py and siteaudit.py pass.
 
+## Also done — Step 2: ZIP codes on every city page (2026-12-31)
+- Every city page now has a "ZIP codes served" section listing all its ZIP codes (2,930 across 175 cities, from 2 in Olathe to 211 in New York), from the Census 2020 ZCTA-to-place relationship file. Rule: at least 25% of the ZIP's land is in the city, or the ZIP covers at least 5% of the city. Louisville combines its two Census places.
+- The at-a-glance table shows the count and links to the list. Data in `research/27-city-zip-codes.json`.
+- Note: a few hand-picked sample ZIPs in meta.json (e.g. Las Vegas 89148, Savannah 31410) are mailing-address ZIPs outside city limits; they stay in the county wording but are not in the city list.
+
 ## Coming
 | Build | Scope | Needs from owner |
 | --- | --- | --- |
