@@ -106,7 +106,7 @@ Last updated: 2026-11-24 (Build 10 — staged with 6c–9, waiting on Census dat
 - The at-a-glance table shows the count and links to the list. Data in `research/27-city-zip-codes.json`.
 - Note: a few hand-picked sample ZIPs in meta.json (e.g. Las Vegas 89148, Savannah 31410) are mailing-address ZIPs outside city limits; they stay in the county wording but are not in the city list.
 
-## Build 11 in progress (one page at a time)
+## Build 11 (done, one page at a time)
 - 1/7 done: Septic Tank Repair (`/services/septic-tank-repair/`), 1,698 words. Covers repair, drain field repair, inspections and new systems. Competitor pages run about 300–1,000 words; this page covers four keyword intents.
 - 2/7 done: Septic Tank Pumping (`/services/septic-tank-pumping/`), 1,668 words, with the Ohio State Extension pumping-frequency table and the EPA pump-out rule.
 - audit.py home cap raised to 2,000 words (services grid grows with each new service).
@@ -114,7 +114,9 @@ Last updated: 2026-11-24 (Build 10 — staged with 6c–9, waiting on Census dat
 - 4/7 done: Sump Pump Repair (`/services/sump-pump-repair/`), 1,697 words. Owner chose to split: the existing sump page now targets installation and battery backup only, and the two link both ways.
 - 5/7 done: Water Softener Repair (`/services/water-softener-repair/`), 1,529 words; existing softener page now targets installation and replacement.
 - 6/7 done: Tankless Water Heater Repair & Flushing (`/services/tankless-water-heater-repair/`), 1,698 words; existing tankless page now targets installation and sizing.
-- Next: 7/7 Guide: How to Unclog a Toilet.
+- 7/7 done: Guide How to Unclog a Toilet (`/blog/how-to-unclog-a-toilet/`), 1,879 words.
+- **Build 11 complete.** Site now has 277 pages (276 in the sitemap).
+- Next: Build 12 (Well Pump Repair, Sprinkler Repair, Toilet Installation, and 3 more service pages + 2 guides; see docs/PipeMend-Service-Expansion-Plan.xlsx).
 
 ## Coming
 | Build | Scope | Needs from owner |
