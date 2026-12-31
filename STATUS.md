@@ -112,7 +112,8 @@ Last updated: 2026-11-24 (Build 10 — staged with 6c–9, waiting on Census dat
 - audit.py home cap raised to 2,000 words (services grid grows with each new service).
 - 3/7 done: Boiler Repair & Installation (`/services/boiler-repair/`), 1,700 words, covering repair, installation and radiant floor heat.
 - 4/7 done: Sump Pump Repair (`/services/sump-pump-repair/`), 1,697 words. Owner chose to split: the existing sump page now targets installation and battery backup only, and the two link both ways.
-- Next: 5/7 Water Softener Repair.
+- 5/7 done: Water Softener Repair (`/services/water-softener-repair/`), 1,529 words; existing softener page now targets installation and replacement.
+- Next: 6/7 Tankless Water Heater Repair (same split planned).
 
 ## Coming
 | Build | Scope | Needs from owner |

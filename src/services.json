@@ -19,6 +19,7 @@
  {"slug": "sump-pump-repair", "name": "Sump pump repair", "card": "Pumps that won't start, run nonstop or hum, plus float switches, check valves and backups."},
  {"slug": "sump-pump-installation", "name": "Sump pump installation", "card": "New sump pits and pumps with battery backups, check valves and alarms to keep basements dry."},
  {"slug": "gas-line-repair", "name": "Gas line repair", "card": "Gas leaks, new appliance hookups and gas line repairs, pressure-tested to code."},
+ {"slug": "water-softener-repair", "name": "Water softener repair", "card": "Hard water coming through, salt bridges, units that won't regenerate and worn resin fixed."},
  {"slug": "water-softener-installation", "name": "Water softener installation", "card": "Water softeners and filters sized to your water test and plumbed in with a bypass."},
  {"slug": "backflow-testing", "name": "Backflow testing", "card": "Annual backflow preventer testing, repair and reports filed with your water utility."},
  {"slug": "commercial-plumbing", "name": "Commercial plumbing", "card": "Plumbing for restaurants, offices, stores and rental buildings, including grease traps."}
