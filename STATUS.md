@@ -97,14 +97,13 @@ Last updated: 2026-11-24 (Build 10 — staged with 6c–9, waiting on Census dat
 - Google Analytics 4 (`G-2QYK3W0TW4`, set as `ga_id` in `src/site.json`) loads on every page via `/js/ga.js`. Phone taps send `click_to_call`; contact-form sends send `generate_lead`. Mark both as key events in GA4.
 - Privacy policy now names Google Analytics and its cookies, with opt-out links.
 
+## Also done — Step 1: 125 staged cities published (2026-12-31)
+- Census housing and heating-fuel data for the 125 cities in Builds 6c–10 pulled from the ACS 2020–2024 5-year table-based summary files on www2.census.gov (the API now needs a key). The 50 live cities were re-pulled the same way and match the existing data.
+- Site now has 270 pages (175 city pages); sitemap 269 URLs. audit.py, readability.py and siteaudit.py pass.
+
 ## Coming
 | Build | Scope | Needs from owner |
 | --- | --- | --- |
-| 6c (finish) | Owner runs `scripts/census_pull.py`; then build, audit and publish the 25 staged cities | Census files |
-| 7 (finish) | Census data in → publish 6c + 7 (49 cities, 194 pages) | Owner runs script |
-| 8 (finish) | Census data in → publish 6c + 7 + 8 (75 cities, 220 pages) | Owner runs script |
-| 9 (finish) | Census data in → publish 6c–9 (100 cities, 245 pages) | Owner runs script |
-| 10 (finish) | Census data in → publish 6c–10 (125 cities, 270 pages) | Owner runs script |
 | 11 (next) | Fact-check pass on staged city copy (utilities, permit offices) with web search, or Wave 3 remainder (Chattanooga, Tallahassee, Bridgeport, Eugene, Salem, Augusta, …) — owner's choice | — |
 | 7, 7b | Wave 2 cities, 25 per build | — |
 | 8+ | Wave 3 towns (50+ searches/mo) 25 per build; next guides; Search Console refreshes | Search Console access once live |
